@@ -1,4 +1,4 @@
-## Debt
+## Backlog
 ### Java
 * Java Concurrency in Practice
 * Kotlin tutorial (also course in stepik if makes sense)
