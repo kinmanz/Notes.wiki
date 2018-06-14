@@ -46,4 +46,4 @@
 ### Concurrency
 * Common problem
 * types of locks (wait-free, lock-free ...) (spin-lock, mutex - failing in kernel space)
-* Закон андала
+* Закон Андала
