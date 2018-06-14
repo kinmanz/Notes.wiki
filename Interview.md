@@ -1,8 +1,8 @@
-###Math
+### Math
 * Теорема Кронекера-Каппели
 * Линейная независимость
 * Производная синуса и косинуса
-###Algorithms
+### Algorithms
 * Dfs and bfs
 * trees (usage and main properties) (idea about B-trees)
 * Основные сортировки
@@ -13,7 +13,7 @@
 * Дерево отрезков (и its usage)
 * Heap (usage as priority queue)
 * Дейкстра и другие для нахождения крат путей.
-###Java 
+### Java 
 * Variables sizes (and auto casting)
 * WeakReferences (and other types)
 * String pool intern (== operator)
@@ -33,17 +33,17 @@
 * Autocloseable java 7 (exception handling from close not in catch?)
 * substring() в java ( how does it work гугли
 
-###DataBases
+### DataBases
 * Уровни изоляции транзакций
 * Нормальные формы
 * Having, group by, join inner and right/left sql
 
-###Linux
+### Linux
 * grep
 * ps
 * pgrep
 
-###Concurrency
+### Concurrency
 * Common problem
 * types of locks (wait-free, lock-free ...) (spin-lock, mutex - failing in kernel space)
 * Закон андала
