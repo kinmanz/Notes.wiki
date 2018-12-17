@@ -1,3 +1,22 @@
+Ask for clarification
+And write it down
+Think aloud, they can help you
+Think about that are you going to write, before writing
+Test it in real time, make example, edge case
+
+Algorithms (алгоритм про заполнение рюкзака, деревья, данимичесеое программирование, сориировки, прогрессии чтобы считать сложность)
+System design
+Probabilty combinatoric(сочетания, перестановки и тд)
+семафоры, мьютексы, локи
+ Context switching
+Scheduler
+
+Entrophy tree
+
+Поясняй всё, говори мысли, проси пояснять, думай на будущее о решение
+
+Попиши код на Java на листочке
+
 алгоритмы 
 1) что такое куча, для чего нужна (иерахическая сортировка) 
 2) что такое бин дерево, для чего оно нужно, что такое бин дерево поиска (примеры имплементации кода) 
