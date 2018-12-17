@@ -100,6 +100,18 @@ http://e-maxx.ru/algo/prefix_function
 * Autocloseable java 7 (exception handling from close not in catch?)
 * substring() в java ( how does it work гугли
 
+Firewall
+How dns work
+ps ax | grep pid
+ 
+top and toph
+ 
+Сетевые графы крит путь
+ 
+Алгоритм деницы и дерево полиндромов
+ 
+Суффиксное дерево, ахо Карасик
+
 ### DataBases
 * Уровни изоляции транзакций
 * Нормальные формы
