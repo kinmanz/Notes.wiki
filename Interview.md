@@ -19,7 +19,7 @@ Entrophy tree
 
 Алгоритм Карацубы умножения чисел
 
-less, head, top
+less, head, top, grep, tail, pgrep, ps, kill
 
 NP-полные и англ название
 алгоритмы 
