@@ -19,6 +19,8 @@ Entrophy tree
 
 Алгоритм Карацубы умножения чисел
 
+LCA - Least Common Ancestor.
+
 cas
 less, head, top, grep, tail, pgrep, ps, kill, sed
 
