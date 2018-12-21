@@ -10,3 +10,13 @@ Books Google:
 * USACO Training 
 * Algorithms, 4th Edition
 
+Generic Coding Resources :
+* Topcoder.com
+* Codeforces
+* github
+* SPOJ
+* Leetcode
+* Codechef.com
+* Interviewbit.com
+* Hackerrank.com
+
