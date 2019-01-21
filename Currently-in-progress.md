@@ -1,1 +1,7 @@
-Currently in progress:
+Sqrt decompos
+Другие способы lca
+
+Курсы
+Статистика
+Седжвик 2
+Нлп
