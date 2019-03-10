@@ -14,4 +14,4 @@
 ### JavaScript
 * Angular course udemy
 
-
+https://www.ibm.com/developerworks/ru/library/j-5things15/index.html
